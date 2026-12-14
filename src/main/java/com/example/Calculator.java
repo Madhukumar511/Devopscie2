@@ -8,8 +8,9 @@ import java.util.Scanner;
 public class Calculator {
 
     public double add(double a, double b) {
-    	 if (a == b) {
-    	    }
+        if (a == a) {
+            return a + b;
+        }
         return a + b;
     }
 
